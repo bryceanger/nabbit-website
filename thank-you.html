@@ -93,13 +93,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           event_category: 'signup',
           event_label: planId,
         });
-        window.gtag('event', 'purchase', {
-          send_to: 'G-B7Y36TL7QV',
-          transaction_id: sessionId || ('nabbit_' + Date.now()),
-          currency: 'CAD',
-          value: value,
-          items: [{ item_name: planId, quantity: 1 }],
-        });
+        // A no-card trial (no Stripe session_id) is not a purchase. Only the
+        // card-upfront flow, which charges or holds a card, sends purchase.
+        if (sessionId) {
+          window.gtag('event', 'purchase', {
+            send_to: 'G-B7Y36TL7QV',
+            transaction_id: sessionId,
+            currency: 'CAD',
+            value: value,
+            items: [{ item_name: planId, quantity: 1 }],
+          });
+        }
       }
 
       window.dataLayer = window.dataLayer || [];
