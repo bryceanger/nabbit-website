@@ -673,6 +673,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav-more ul a:hover { background: var(--bg); }
   @media (max-width:768px){#mainNav .nav-actions{display:flex!important;margin-left:auto;align-items:center}#mainNav .nav-actions>.btn{display:none!important}#mainNav .nav-login{background:var(--indigo-lt);border:1px solid var(--indigo);color:var(--indigo-dk);font-weight:700;font-size:.82rem;border-radius:100px;padding:.45rem .9rem;min-height:40px;margin-right:.6rem}#mobileMenu a[href="/login"]{display:none!important}}</style>
   <link rel="manifest" href="/manifest.json">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="icon" type="image/png" sizes="32x32" href="https://gojybvyjampzvuvoihql.supabase.co/storage/v1/object/public/brand-assets/icon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="https://gojybvyjampzvuvoihql.supabase.co/storage/v1/object/public/brand-assets/icon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="https://gojybvyjampzvuvoihql.supabase.co/storage/v1/object/public/brand-assets/icon-512.png">
@@ -760,6 +761,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "description": "Receipt management for Canadian small businesses",
       "publisher": { "@id": "https://nabbit.ca/#organization" },
       "inLanguage": "en-CA"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://nabbit.ca/#cpa-team",
+      "name": "Nabbit CPA Team",
+      "jobTitle": "CPA Team — Canadian Tax & Bookkeeping",
+      "worksFor": { "@id": "https://nabbit.ca/#organization" },
+      "url": "https://nabbit.ca/author/nabbit-team",
+      "sameAs": ["https://www.linkedin.com/company/nabbit-app"],
+      "knowsAbout": ["CRA compliance", "GST/HST", "Input Tax Credits", "QuickBooks Online", "Canadian small business accounting"]
     },
     {
       "@type": "FAQPage",
@@ -983,7 +994,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="proof-inner">
     
     
-    <div class="proof-stat"><div class="proof-num">99.4%</div><div class="proof-label">capture accuracy</div></div>
+    <div class="proof-stat"><div class="proof-num">99.4%</div><div class="proof-label">capture accuracy<sup><a href="#accuracy-note" style="color:inherit;font-size:.6em;vertical-align:super;text-decoration:none" aria-label="Accuracy methodology note">†</a></sup></div></div>
     <div class="proof-div" aria-hidden="true"></div>
     <div class="proof-stat"><div class="proof-num">CRA</div><div class="proof-label">compliant receipt format &amp; storage</div></div>
     <div class="proof-div" aria-hidden="true"></div>
@@ -1184,14 +1195,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="testi-text">&ldquo;Nabbit has helped us manage multiple budgets, reimbursements and receipts across a wide range of users. Receipts are easily organized and captured, and we no longer have to hound people for receipts.&rdquo;</p>
         <div class="testi-author">
           <div class="testi-av" style="background:#00A854">DLL</div>
-          <div><div class="testi-name">Dundas Little League</div><div class="testi-role">Treasurer</div></div>
+          <div><div class="testi-name">Dundas Little League</div><div class="testi-role">Treasurer — Dundas Little League, Ontario</div></div>
         </div>
       </div>
       <div class="testi-card">
         <p class="testi-text">&ldquo;We utilized Nabbit to help with receipt management. Sales staff were always losing their receipts. With Nabbit, they could take a picture at the time of an expense and then forget about it. Accounting, meanwhile, had everything they needed, and we were all happy!&rdquo;</p>
         <div class="testi-author">
           <div class="testi-av" style="background:#0099CC">EVM</div>
-          <div><div class="testi-name">EVM Group</div><div class="testi-role">Staff Accountant</div></div>
+          <div><div class="testi-name">EVM Group</div><div class="testi-role">Staff Accountant — EVM Group</div></div>
         </div>
       </div>
       <div class="testi-card">
@@ -1215,6 +1226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="body-copy" style="margin-bottom:1rem">Nabbit was built out of frustration. After years of watching small business owners lose deductions, miss receipts, and spend their weekends reconciling paper stubs, we decided to fix it.</p>
         <p class="body-copy" style="margin-bottom:1rem">We're a Canadian company. Our product is built for Canadian tax rules — CRA compliance, HST/GST, QuickBooks integration — not bolted on after the fact.</p>
         <p class="body-copy" style="margin-bottom:2rem">The name? "Nab it" — to seize suddenly. Like a rabbit snatching something up before it disappears. That's what Nabbit does to your receipts.</p>
+        <p class="body-copy" style="margin-bottom:1.5rem;font-size:.88rem;color:var(--slate-lt)">Our CPA team has accounting credentials earned in Canada and direct experience with CRA audit requirements, HST/GST rules, and QuickBooks Online. <a href="/author/nabbit-team" style="color:var(--indigo);font-weight:600">Meet the Nabbit CPA Team →</a></p>
         <a href="mailto:hello@nabbit.ca" class="btn btn-primary">Get in touch →</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:1.25rem;">
@@ -1230,6 +1242,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div style="font-size:1.5rem;flex-shrink:0" aria-hidden="true">⚡</div>
           <div><div style="font-family:var(--font-d);font-weight:700;font-size:.9rem;color:var(--slate);margin-bottom:.3rem">AI-powered extraction</div><div style="font-size:.85rem;color:var(--slate-lt);line-height:1.6">Powered by Anthropic's Claude vision API. Reads and categorises your receipt in under 15 seconds.</div></div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BY THE NUMBERS ──────────────────────── -->
+<section style="padding:clamp(3rem,6vw,5rem) 0;background:#f0fdf4;border-top:1px solid #d1fae5;border-bottom:1px solid #d1fae5;" aria-label="Key facts about Canadian receipt compliance">
+  <div class="container" style="max-width:860px;">
+    <div style="text-align:center;margin-bottom:2.5rem">
+      <span class="eyebrow" style="display:block;margin-bottom:.5rem">By the numbers</span>
+      <h2 class="section-title" style="font-size:clamp(1.4rem,3vw,2rem)">Why Canadian SMBs can't afford to lose receipts</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;">
+      <div style="background:#fff;border:1px solid #d1fae5;border-radius:16px;padding:1.5rem;text-align:center;">
+        <div style="font-size:2.2rem;font-weight:800;color:#00A854;line-height:1">6 years</div>
+        <div style="font-size:.88rem;color:var(--slate-lt,#5A7060);margin-top:.5rem;line-height:1.5">The CRA requires businesses to keep supporting documents — including receipts — for <strong>six years</strong> from the end of the tax year they relate to. <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/how-long-keep-your-records.html" rel="noopener" style="color:var(--indigo,#00A854);font-weight:600" target="_blank">CRA source →</a></div>
+      </div>
+      <div style="background:#fff;border:1px solid #d1fae5;border-radius:16px;padding:1.5rem;text-align:center;">
+        <div style="font-size:2.2rem;font-weight:800;color:#00A854;line-height:1">Input Tax<br>Credits</div>
+        <div style="font-size:.88rem;color:var(--slate-lt,#5A7060);margin-top:.5rem;line-height:1.5">ITCs can only be claimed if you hold a valid receipt showing the supplier's GST/HST number. A missing or illegible receipt means the ITC is denied — no exceptions. <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/complete-file-input-tax-credit.html" rel="noopener" style="color:var(--indigo,#00A854);font-weight:600" target="_blank">CRA source →</a></div>
+      </div>
+      <div style="background:#fff;border:1px solid #d1fae5;border-radius:16px;padding:1.5rem;text-align:center;">
+        <div style="font-size:2.2rem;font-weight:800;color:#00A854;line-height:1">99.4%</div>
+        <div style="font-size:.88rem;color:var(--slate-lt,#5A7060);margin-top:.5rem;line-height:1.5">Nabbit's AI capture accuracy for vendor, amount, and tax — meaning nearly every receipt is filed correctly without manual correction. <a href="#accuracy-note" style="color:var(--indigo,#00A854);font-weight:600">Methodology <sup>†</sup></a></div>
       </div>
     </div>
   </div>
@@ -1369,6 +1405,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </section>
+
+<!-- ─── ACCURACY NOTE ──────────────────────── -->
+<p id="accuracy-note" style="font-size:.75rem;color:var(--muted,#6b7280);text-align:center;padding:.75rem 1.5rem;max-width:680px;margin:0 auto;line-height:1.6;"><sup>†</sup> 99.4% capture accuracy measured across receipts processed on the Nabbit platform. Accuracy is defined as correct extraction of vendor name, total amount, and tax amount without manual correction. <a href="mailto:hello@nabbit.ca" style="color:inherit;text-decoration:underline">Contact us</a> for full methodology details.</p>
 
 <!-- ─── CTA BANNER ────────────────────────── -->
 <div class="cta-banner">
