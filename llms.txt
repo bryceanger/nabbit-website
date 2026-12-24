@@ -20,6 +20,8 @@
 - [Canadian Business Expense Categories: Complete Tax List](https://nabbit.ca/resources/canadian-business-expense-categories): A complete list of deductible business expense categories for Canadian small businesses, with CRA notes and common ITC considerations for each type.
 - [Expense Report Template for Canadian Business](https://nabbit.ca/resources/expense-report-template-canada): Expense report layout for Canadian businesses: GST/HST columns, receipt checks and meal rules. Copy the fields into your own spreadsheet.
 
+- [What Self-Employed Expenses Can You Claim in Canada?](https://nabbit.ca/resources/self-employed-expenses-canada): Common T2125 deductions, limits and due dates.
+- [Lost Receipts or a Shoebox Full?](https://nabbit.ca/resources/lost-business-receipts-canada): Replacing receipts and clearing a backlog.
 - [How to Track Business Expenses in Canada (2026)](https://nabbit.ca/expense-tracking-canada): A five-step way to track business expenses in Canada: what to record on each receipt, how to split out GST/HST, and when a spreadsheet stops working.
 
 ## Comparisons
