@@ -20,6 +20,8 @@
 - [Canadian Business Expense Categories: Complete Tax List](https://nabbit.ca/resources/canadian-business-expense-categories): A complete list of deductible business expense categories for Canadian small businesses, with CRA notes and common ITC considerations for each type.
 - [Expense Report Template for Canadian Business](https://nabbit.ca/resources/expense-report-template-canada): Expense report layout for Canadian businesses: GST/HST columns, receipt checks and meal rules. Copy the fields into your own spreadsheet.
 
+- [How to Track Business Expenses in Canada (2026)](https://nabbit.ca/expense-tracking-canada): A five-step way to track business expenses in Canada: what to record on each receipt, how to split out GST/HST, and when a spreadsheet stops working.
+
 ## Comparisons
 - [Nabbit vs. Dext: Which Is Better for Canadian Business?](https://nabbit.ca/vs/dext): Comparing Nabbit and Dext for Canadian expense management. See how they handle GST/HST, CRA compliance, QuickBooks sync, and Canadian pricing.
 - [Nabbit vs. Expensify: Which Is Better for Canadian Teams?](https://nabbit.ca/vs/expensify): Comparing Nabbit and Expensify for Canadian businesses. GST/HST, CRA compliance, QuickBooks Canada, pricing in CAD — here's the honest breakdown.

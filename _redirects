@@ -10,6 +10,9 @@ https://www.nabbit.ca/* https://nabbit.ca/:splat 301!
 /blog/no-receipt-no-itc /resources/no-receipt-no-itc 301!
 /blog/no-receipt-no-itc.html /resources/no-receipt-no-itc 301!
 
+/dext-alternative /vs/dext 301!
+/expense-tracking-canada.html /expense-tracking-canada 301!
+
 # HeyCatch short links (single-character paths) -> attribution
 /a /?utm_source=heycatch&utm_campaign=a 302
 /b /?utm_source=heycatch&utm_campaign=b 302
