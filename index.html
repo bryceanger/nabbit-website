@@ -671,7 +671,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav-more:hover ul, .nav-more:focus-within ul { display: flex; }
     .nav-more ul a { display: block; padding: .5rem .75rem; border-radius: 8px; }
     .nav-more ul a:hover { background: var(--bg); }
-  @media (max-width:768px){#mainNav .nav-actions{display:flex!important;margin-left:auto;align-items:center}#mainNav .nav-actions>.btn{display:none!important}#mainNav .nav-login{background:var(--indigo-lt);border:1px solid var(--indigo);color:var(--indigo-dk);font-weight:700;font-size:.82rem;border-radius:100px;padding:.45rem .9rem;min-height:40px;margin-right:.6rem}#mobileMenu a[href="/login"]{display:none!important}}</style>
+  @media (max-width:768px){#mainNav .nav-actions{display:flex!important;margin-left:auto;align-items:center}#mainNav .nav-actions>.btn{display:none!important}#mainNav .nav-login{background:var(--indigo-lt);border:1px solid var(--indigo);color:var(--indigo-dk);font-weight:700;font-size:.82rem;border-radius:100px;padding:.45rem .9rem;min-height:40px;margin-right:.6rem}#mobileMenu a[href="/login"]{display:none!important}}    /* ─── HERO HOOK: one question and a slip that answers it ─── */
+    .hook h1 { letter-spacing: -.03em; max-width: 12ch; margin-bottom: 1.25rem; }
+    .hook .hero-sub { font-size: 1.2rem; line-height: 1.55; max-width: 34ch; margin-bottom: 2rem; color: var(--slate-md); }
+    .hook-more { color: var(--slate-md); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; padding: .75rem .25rem; }
+    .hook-note { margin-top: .9rem; font-size: .95rem; color: var(--slate-lt); }
+    .hook .hero-visual { filter: drop-shadow(0 10px 24px rgba(15,26,18,.14)); }
+    .slip {
+      width: 100%; max-width: 400px; background: #fff; color: var(--slate); text-align: center;
+      padding: 2rem 1.75rem 2.75rem;
+      --z: 14px; /* torn bottom edge */
+      -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / var(--z) 100%;
+      mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / var(--z) 100%;
+    }
+    .slip label, .slip-label { display: block; font-size: 1rem; color: var(--slate-md); }
+    .slip-spend { font-size: 1.05rem; color: var(--slate-md); margin: .15rem 0 .5rem; }
+    .slip-spend span { font-family: var(--font-d); font-weight: 800; font-size: 1.6rem; color: var(--slate); }
+    .slip input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; background: none; cursor: pointer; margin: 0; }
+    .slip input[type=range]::-webkit-slider-runnable-track { height: 8px; border-radius: 8px; background: linear-gradient(90deg, var(--indigo) var(--fill, 16%), var(--border) var(--fill, 16%)); }
+    .slip input[type=range]::-moz-range-track { height: 8px; border-radius: 8px; background: var(--border); }
+    .slip input[type=range]::-moz-range-progress { height: 8px; border-radius: 8px; background: var(--indigo); }
+    .slip input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -11px; border-radius: 50%; background: var(--indigo); border: 4px solid #fff; box-shadow: 0 2px 8px rgba(15,26,18,.35); }
+    .slip input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--indigo); border: 4px solid #fff; box-shadow: 0 2px 8px rgba(15,26,18,.35); }
+    .slip input[type=range]:focus-visible { outline: 3px solid var(--indigo-dk); outline-offset: 2px; border-radius: 8px; }
+    .slip-rule { border-top: 2px dashed var(--border); margin: .75rem 0 1.1rem; }
+    .slip-total { display: block; font-family: var(--font-d); font-weight: 800; font-size: clamp(3.5rem, 9vw, 5rem); line-height: 1.05; letter-spacing: -.04em; color: var(--indigo-dk); font-variant-numeric: tabular-nums; }
+    .slip-fine { font-size: .8rem; line-height: 1.45; color: var(--slate-lt); margin-top: 1rem; }
+    @media (max-width: 768px) {
+      .hero.hook { padding-top: 1.75rem; gap: 1.5rem; }
+      .hook h1 { max-width: none; font-size: clamp(2.1rem, 10vw, 2.8rem); margin-bottom: .75rem; }
+      .hook .hero-sub { font-size: 1.08rem; margin-bottom: 1.25rem; }
+      .hook .hero-actions { gap: .25rem; }
+      .hook-more { text-align: center; }
+      .hook-note { text-align: center; margin-top: 0; order: 3; }
+      .slip { margin: 0 auto; }
+    }
+  </style>
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" type="image/png" sizes="32x32" href="https://gojybvyjampzvuvoihql.supabase.co/storage/v1/object/public/brand-assets/icon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="https://gojybvyjampzvuvoihql.supabase.co/storage/v1/object/public/brand-assets/icon-192.png">
@@ -906,77 +941,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ─── HERO ────────────────────────────── -->
 <section>
   <div class="container">
-    <div class="hero">
-
+    <div class="hero hook">
       <div class="hero-copy">
-        <span class="eyebrow">Your glovebox shoebox, digitized</span>
-        <h1>Never lose a receipt.<br><span class="accent">Or the HST on it.</span></h1>
-        <p class="hero-sub">Two seconds at the counter. Nabbit reads the vendor, amount, tax, and registration number automatically. By the time you're back in the truck, it's categorized and ready for Google Drive or QuickBooks.</p>
-        <p class="hero-sub" style="font-size:.9rem;color:var(--sage);font-style:italic;margin-top:-.5rem;">Your bookkeeper sees it instantly, so you look like the organized one when the books close. The CRA can see it in six years. Either way, the proof is there.</p>
+        <h1>How much HST is in your glovebox?</h1>
+        <p class="hero-sub">Lose the receipt and you can lose the HST on it. Snap it, and Nabbit keeps both.</p>
         <div class="hero-actions">
-          <button class="btn btn-primary btn-lg" onclick="window.location.href='https://app.nabbit.ca/signup'">Snap your first receipt free — 14 days, no card →</button>
-          <a class='btn btn-outline' href='/nabbit-prospect-walkthrough' target='_blank'>See how it works</a>
+          <button class="btn btn-primary btn-lg" onclick="nbTrack('hero_trial_click');window.location.href='https://app.nabbit.ca/signup'">Try it on one receipt</button>
+          <a class="hook-more" href="#how">See how it works</a>
         </div>
-        <div class="hero-trust">
-        </div>
-    </div>
+        <p class="hook-note">Free for 14 days. No credit card.</p>
+      </div>
 
-      <style>
-#hiw>div:nth-child(2)>div:nth-child(n+2){opacity:0;animation:hiw-in .6s ease forwards}
-#hiw>div:nth-child(2)>div:nth-child(2){animation-delay:.2s}
-#hiw>div:nth-child(2)>div:nth-child(3){animation-delay:.7s}
-#hiw>div:nth-child(2)>div:nth-child(4){animation-delay:1.2s}
-#hiw>div:nth-child(3){opacity:0;animation:hiw-in .6s ease 1.8s forwards}
-#hiw>div:nth-child(2)>div:first-child{animation:hiw-flow .9s linear infinite}
-#hiw>div:nth-child(2)>div:nth-child(n+2)>div:first-child{animation:hiw-pop 4.5s ease-in-out infinite}
-#hiw>div:nth-child(2)>div:nth-child(2)>div:first-child{animation-delay:2s}
-#hiw>div:nth-child(2)>div:nth-child(3)>div:first-child{animation-delay:3.5s}
-#hiw>div:nth-child(2)>div:nth-child(4)>div:first-child{animation-delay:5s}
-@keyframes hiw-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes hiw-flow{to{background-position:0 13px}}
-@keyframes hiw-pop{0%,30%,100%{transform:scale(1)}12%{transform:scale(1.14)}}
-@media (prefers-reduced-motion: reduce){#hiw *{animation:none!important;opacity:1!important}}
-</style>
-<div class="hero-visual">
-          <div id="hiw" style="width:100%;max-width:500px;margin:0 auto;background:#fff;border:1px solid #D6E8DB;border-radius:24px;box-shadow:0 20px 60px rgba(0,168,84,.14),0 4px 16px rgba(15,26,18,.08);padding:1.75rem">
-          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#00A854;margin-bottom:1.4rem">How Nabbit works</div>
-          <div style="position:relative;display:flex;flex-direction:column;gap:1.3rem">
-            <div style="position:absolute;left:21px;top:24px;bottom:24px;width:2px;background:repeating-linear-gradient(#00A854 0 6px,transparent 6px 13px);z-index:0"></div>
-            <div style="position:relative;z-index:1;display:flex;gap:1rem;align-items:flex-start">
-              <div style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#00A854;box-shadow:0 0 0 5px #E8F5EE;display:flex;align-items:center;justify-content:center">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-              </div>
-              <div style="padding-top:2px">
-                <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.02rem;color:#0F1A12">Snap the receipt</div>
-                <div style="font-size:.9rem;color:#5A7060;line-height:1.5;margin-top:2px">A photo, PDF or screenshot, however it lands in your hands.</div>
-              </div>
-            </div>
-            <div style="position:relative;z-index:1;display:flex;gap:1rem;align-items:flex-start">
-              <div style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#0099CC;box-shadow:0 0 0 5px #E0F4FB;display:flex;align-items:center;justify-content:center">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.6 1.6L21 17l-1.4.4L19 19l-.6-1.6L17 17l1.4-.4z"/></svg>
-              </div>
-              <div style="padding-top:2px">
-                <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.02rem;color:#0F1A12">Nabbit reads it</div>
-                <div style="font-size:.9rem;color:#5A7060;line-height:1.5;margin-top:2px">Vendor, amount, date, HST and category, pulled automatically.</div>
-              </div>
-            </div>
-            <div style="position:relative;z-index:1;display:flex;gap:1rem;align-items:flex-start">
-              <div style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#007A3D;box-shadow:0 0 0 5px #E8F5EE;display:flex;align-items:center;justify-content:center">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
-              </div>
-              <div style="padding-top:2px">
-                <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.02rem;color:#0F1A12">Synced and done</div>
-                <div style="font-size:.9rem;color:#5A7060;line-height:1.5;margin-top:2px">Straight to QuickBooks, Google Drive or SharePoint.</div>
-              </div>
-            </div>
-          </div>
-          <div style="margin-top:1.6rem;padding:.85rem 1rem;border-radius:14px;background:#E8F5EE;display:flex;align-items:center;gap:.6rem">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#007A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <div style="font-size:.82rem;color:#2D4A35;line-height:1.4"><strong style="color:#0F1A12">Done in seconds.</strong> HST and category captured, filed and CRA-ready.</div>
-          </div>
+      <div class="hero-visual">
+        <div class="slip" role="group" aria-label="HST estimate">
+          <label for="hstSpend">Receipts I don't keep</label>
+          <div class="slip-spend"><span id="hstSpendOut">$200</span> a month</div>
+          <input type="range" id="hstSpend" min="50" max="1000" step="50" value="200" aria-valuetext="$200 a month"/>
+          <div class="slip-rule" aria-hidden="true"></div>
+          <div class="slip-label">HST you could be giving up</div>
+          <output class="slip-total" id="hstTotal" for="hstSpend">$276</output>
+          <div class="slip-label">every year</div>
+          <p class="slip-fine">Based on 13% HST included in the price, if you're registered to claim it back.</p>
         </div>
-        </div>
+      </div>
+    </div>
+  </div>
 </section>
+<script>
+  function nbTrack(name) { try { if (typeof gtag === 'function') gtag('event', name, { send_to: 'G-B7Y36TL7QV' }); } catch (e) {} }
+  (function () {
+    var s = document.getElementById('hstSpend'), used = false;
+    if (!s) return;
+    function draw() {
+      var spend = Number(s.value), money = '$' + spend.toLocaleString('en-CA');
+      document.getElementById('hstSpendOut').textContent = money;
+      document.getElementById('hstTotal').textContent = '$' + Math.round(spend * 12 * 13 / 113).toLocaleString('en-CA');
+      s.setAttribute('aria-valuetext', money + ' a month');
+      s.style.setProperty('--fill', (spend - s.min) / (s.max - s.min) * 100 + '%');
+    }
+    s.addEventListener('input', function () { draw(); if (!used) { used = true; nbTrack('hero_slider_used'); } });
+    draw();
+  })();
+</script>
 
 <!-- ─── PROOF STRIP ───────────────────────── --><!-- cache-bust: 2026-09-10 -->
 <div class="proof" role="region" aria-label="Key statistics">
